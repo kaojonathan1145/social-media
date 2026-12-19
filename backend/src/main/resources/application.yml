@@ -1,0 +1,21 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: "jdbc:sqlserver://127.0.0.1:1433;databaseName=${DB_NAME:SocialMedia};encrypt=true;trustServerCertificate=${app.sqlserver.trust-server-certificate:false}"
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+  sql:
+    init:
+      mode: never
+
+---
+spring:
+  config:
+    activate:
+      on-profile: local
+
+app:
+  sqlserver:
+    trust-server-certificate: true
