@@ -6,7 +6,6 @@
 
 ## 系統畫面
 
-| 瀏覽、註冊與撰寫留言 | 發文、登入與留言結果 |
 | --- | --- |
 | ![首頁文章列表](docs/screenshots/home.png)<br>**首頁**　訪客可瀏覽公開文章。 | ![會員發文與文章管理](docs/screenshots/post.png)<br>**發文**　會員可發表文章，作者可編輯或刪除。 |
 | ![會員註冊表單](docs/screenshots/register.png)<br>**註冊**　填寫名稱、手機號碼、電子郵件及密碼。 | ![手機號碼登入表單](docs/screenshots/login.png)<br>**登入**　使用手機號碼及密碼登入。 |
